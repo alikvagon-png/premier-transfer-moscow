@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
   <meta name="apple-mobile-web-app-title" content="Премьер Трансфер" />
   <meta name="theme-color" content="#16222E" />
   <title>Персональный трансфер в Москве с водителем — E200, S500, V-Class, GLE | Премьер Трансфер</title>
@@ -107,9 +107,21 @@
       #view-fleet:not(.hidden) {
         display: flex;
         flex-direction: column;
-        height: calc(100dvh - 48px - 76px - env(safe-area-inset-bottom, 0px) - 18px);
+        height: calc(100dvh - 48px - 76px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 18px);
         min-height: 0;
         overflow: hidden;
+      }
+      #view-calc:not(.hidden) {
+        height: calc(100dvh - 48px - 76px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 18px);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 108px !important;
+      }
+      #view-about:not(.hidden) {
+        height: calc(100dvh - 48px - 76px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 18px);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 12px;
       }
       #view-home #homeHeroCard {
         flex-shrink: 0;
@@ -183,7 +195,7 @@
 <body class="antialiased selection:bg-petrol selection:text-white safe-bottom">
 
   <!-- Calm Slate-Petrol App Top Bar with Custom SVG Emblem & 5-Language Switcher -->
-  <header class="sticky top-0 z-30 bg-midnight/95 backdrop-blur-md text-white border-b border-white/10">
+  <header class="sticky top-0 z-30 bg-midnight/95 backdrop-blur-md text-white border-b border-white/10 pt-[env(safe-area-inset-top,0px)]">
     <div class="max-w-4xl mx-auto px-2.5 sm:px-5 h-12 sm:h-14 flex items-center justify-between gap-1.5 sm:gap-2">
       <button id="brandHomeBtn" type="button" class="flex items-center gap-1.5 sm:gap-2.5 text-left group min-w-0">
         <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-[#202F3E] via-[#131D27] to-[#0B1218] border border-[#C5A46D]/50 flex items-center justify-center shrink-0 shadow-[0_2px_10px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(242,226,188,0.22)] group-hover:border-[#E6D5B0]/80 transition-colors">
@@ -220,12 +232,12 @@
           <i data-lucide="chevron-down" class="w-3 h-3 text-[#EADAB7] pointer-events-none absolute end-2 top-1/2 -translate-y-1/2"></i>
         </div>
 
-        <a id="topWhatsAppBtn" href="https://wa.me/79990000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="w-8 h-8 rounded-full bg-midnight/85 backdrop-blur-sm hover:bg-midnight border border-[#C5A46D]/40 inline-flex items-center justify-center text-[#EADAB7] transition-colors shrink-0">
+        <a id="topWhatsAppBtn" href="https://wa.me/79688222224" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="w-8 h-8 rounded-full bg-midnight/85 backdrop-blur-sm hover:bg-midnight border border-[#C5A46D]/40 inline-flex items-center justify-center text-[#EADAB7] transition-colors shrink-0">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.37-.15-.2-1.19-1.58-1.19-3.01s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12.99 2.06 1.3 2.35 1.45.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
           </svg>
         </a>
-        <a id="topTelegramBtn" href="https://t.me/premier_transfer_msk" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram" class="w-8 h-8 rounded-full bg-midnight/85 backdrop-blur-sm hover:bg-midnight border border-[#C5A46D]/40 inline-flex items-center justify-center text-[#EADAB7] transition-colors shrink-0">
+        <a id="topTelegramBtn" href="https://t.me/+79688222224" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram" class="w-8 h-8 rounded-full bg-midnight/85 backdrop-blur-sm hover:bg-midnight border border-[#C5A46D]/40 inline-flex items-center justify-center text-[#EADAB7] transition-colors shrink-0">
           <i data-lucide="send" class="w-3.5 h-3.5"></i>
         </a>
         <button id="topOrderBtn" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 rounded-full bg-[#E8F1F4] text-midnight hover:bg-white text-[11px] sm:text-xs font-semibold transition-colors shrink-0">
@@ -633,18 +645,19 @@
         <div id="modalOrderSummary" class="mt-3 p-3 rounded-xl bg-mist border border-[#DFE7EC] text-xs text-ink space-y-1"></div>
 
         <form id="bookingForm" class="mt-3.5 space-y-3">
-          <input id="clientName" type="text" required data-i18n-ph="phName" placeholder="Ваше имя" class="w-full rounded-xl border border-[#CED9E0] px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-petrol" />
-          <input id="clientPhone" type="text" required data-i18n-ph="phPhone" placeholder="Телефон или @username в Telegram" class="w-full rounded-xl border border-[#CED9E0] px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-petrol" />
-          <div class="grid grid-cols-2 gap-2.5">
-            <input id="tripDate" type="datetime-local" required class="w-full rounded-xl border border-[#CED9E0] px-2.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-petrol" />
-            <input id="tripNote" type="text" data-i18n-ph="phNote" placeholder="Адрес / рейс" class="w-full rounded-xl border border-[#CED9E0] px-3 py-2.5 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-petrol" />
+          <div>
+            <label for="clientName" class="block text-[11px] font-medium text-muted mb-1">Ваше имя</label>
+            <input id="clientName" type="text" required data-i18n-ph="phName" placeholder="Ваше имя" class="w-full rounded-xl border border-[#CED9E0] px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#C5A46D]/60" />
           </div>
-          <div class="grid grid-cols-3 gap-1.5">
-            <label class="cursor-pointer"><input type="radio" name="channel" value="Telegram" checked class="peer sr-only" /><span class="block text-center py-2 rounded-xl border border-[#DCE4EA] text-xs font-medium peer-checked:bg-midnight peer-checked:text-white peer-checked:border-midnight">Telegram</span></label>
-            <label class="cursor-pointer"><input type="radio" name="channel" value="WhatsApp" class="peer sr-only" /><span class="block text-center py-2 rounded-xl border border-[#DCE4EA] text-xs font-medium peer-checked:bg-midnight peer-checked:text-white peer-checked:border-midnight">WhatsApp</span></label>
-            <label class="cursor-pointer"><input type="radio" name="channel" value="Call" class="peer sr-only" /><span data-i18n="chCall" class="block text-center py-2 rounded-xl border border-[#DCE4EA] text-xs font-medium peer-checked:bg-midnight peer-checked:text-white peer-checked:border-midnight">Звонок</span></label>
+          <div>
+            <label for="clientPhone" class="block text-[11px] font-medium text-muted mb-1">Номер телефона</label>
+            <input id="clientPhone" type="tel" required placeholder="+7 (999) 000-00-00" class="w-full rounded-xl border border-[#CED9E0] px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#C5A46D]/60" />
           </div>
-          <button type="submit" data-i18n="btnSubmit" class="w-full py-3 rounded-xl bg-midnight text-white text-sm font-semibold hover:bg-petrol transition-colors">
+          <div>
+            <label for="tripDate" class="block text-[11px] font-medium text-muted mb-1">Когда вам перезвонить (дата и время)</label>
+            <input id="tripDate" type="datetime-local" required class="w-full rounded-xl border border-[#CED9E0] px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#C5A46D]/60" />
+          </div>
+          <button type="submit" data-i18n="btnSubmit" class="btn-tactile w-full py-3 rounded-xl bg-midnight/90 border border-[#C5A46D]/50 text-[#EADAB7] text-sm font-semibold hover:bg-midnight transition-colors">
             Отправить заявку
           </button>
         </form>
@@ -1178,7 +1191,7 @@
       });
       const priceBar = document.getElementById('calcPriceBar');
       if (priceBar) priceBar.classList.toggle('hidden', tab !== 'calc');
-      document.body.classList.toggle('app-locked', tab === 'home' || tab === 'fleet');
+      document.body.classList.add('app-locked');
       if (tab === 'home') {
         startFleetAutoplay();
       } else {
@@ -1511,14 +1524,27 @@
       });
     }
 
-    function openBookingModal(title) {
+    function openBookingModal(callbackOnly = false) {
+      const L = t();
       const q = computeQuote();
       document.getElementById('modalFormView').classList.remove('hidden');
       document.getElementById('modalSuccessView').classList.add('hidden');
-      document.getElementById('modalOrderSummary').innerHTML = `
-        <div class="flex justify-between font-semibold text-midnight gap-2"><span>${title || getModeLabel(state.service)}</span><span class="shrink-0">${fmt(q.total)}</span></div>
-        <div class="text-muted">${q.details}</div>
-      `;
+      const titleEl = document.querySelector('#modalFormView h3');
+      const subEl = document.querySelector('#modalFormView p');
+      const sumEl = document.getElementById('modalOrderSummary');
+      if (callbackOnly) {
+        if (titleEl) titleEl.textContent = 'Обратный звонок';
+        if (subEl) subEl.textContent = 'Оставьте контакты — перезвоним в удобное для вас время';
+        sumEl.classList.add('hidden');
+      } else {
+        if (titleEl) titleEl.textContent = L.bookTitle;
+        if (subEl) subEl.textContent = L.bookSub;
+        sumEl.classList.remove('hidden');
+        sumEl.innerHTML = `
+          <div class="flex justify-between font-semibold text-midnight gap-2"><span>${getModeLabel(state.service)}</span><span class="shrink-0">${fmt(q.total)}</span></div>
+          <div class="text-muted">${q.details}</div>
+        `;
+      }
       document.getElementById('bookingModal').classList.remove('hidden');
     }
 
@@ -1628,22 +1654,21 @@
       switchTab('calc');
     });
 
-    document.getElementById('topOrderBtn').addEventListener('click', () => openBookingModal());
-    document.getElementById('calcOrderBtn').addEventListener('click', () => openBookingModal());
+    document.getElementById('topOrderBtn').addEventListener('click', () => openBookingModal(true));
+    document.getElementById('calcOrderBtn').addEventListener('click', () => openBookingModal(false));
     document.getElementById('closeModalBtn').addEventListener('click', () => document.getElementById('bookingModal').classList.add('hidden'));
     document.getElementById('modalDoneBtn').addEventListener('click', () => document.getElementById('bookingModal').classList.add('hidden'));
     document.getElementById('bookingModal').addEventListener('click', (e) => { if (e.target.id === 'bookingModal') e.target.classList.add('hidden'); });
 
     document.getElementById('bookingForm').addEventListener('submit', (e) => {
       e.preventDefault();
-      const L = t();
       const name = document.getElementById('clientName').value.trim();
-      const rawCh = document.querySelector('input[name="channel"]:checked').value;
-      const ch = rawCh === 'Call' ? L.chCall : rawCh;
-      const q = computeQuote();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const dtRaw = document.getElementById('tripDate').value;
+      const dtText = dtRaw ? new Date(dtRaw).toLocaleString('ru-RU', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
       document.getElementById('modalFormView').classList.add('hidden');
       document.getElementById('modalSuccessView').classList.remove('hidden');
-      document.getElementById('modalSuccessText').textContent = L.successMsg(name, fmt(q.total), ch);
+      document.getElementById('modalSuccessText').textContent = `${name || 'Спасибо'}, мы перезвоним вам на номер ${phone}${dtText ? ' — ' + dtText : ''}.`;
       if (window.lucide) window.lucide.createIcons();
     });
 
