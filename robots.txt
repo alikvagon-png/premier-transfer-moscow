@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alikvagon-png.github.io/premier-transfer-moscow/sitemap.xml
